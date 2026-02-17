@@ -1,0 +1,9 @@
+{
+    "indirizzoServer": "127.0.0.1",
+    "tcpPort": "4321",
+    "rmiPort": "2222",
+    "multicastAddress": "238.250.17.32",
+    "multicatPort": "45678",
+    "hostServer": "register",
+    "hostNotify": "notofy"
+}

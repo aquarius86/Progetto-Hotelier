@@ -1,0 +1,38 @@
+{
+  "davide" : {
+    "username" : "davide",
+    "password" : "12345",
+    "rates" : 6,
+    "online" : false
+  },
+  "vincenzo" : {
+    "username" : "vincenzo",
+    "password" : "ViNcEnZ0",
+    "rates" : 3,
+    "online" : false
+  },
+  "manuel" : {
+    "username" : "manuel",
+    "password" : "zleunam",
+    "rates" : 9,
+    "online" : false
+  },
+  "paolo" : {
+    "username" : "paolo",
+    "password" : "paolo11",
+    "rates" : 6,
+    "online" : false
+  },
+  "oliver" : {
+    "username" : "oliver",
+    "password" : "oliver22",
+    "rates" : 9,
+    "online" : false
+  },
+  "giovanni" : {
+    "username" : "giovanni",
+    "password" : "giovanni33",
+    "rates" : 4,
+    "online" : false
+  }
+}
